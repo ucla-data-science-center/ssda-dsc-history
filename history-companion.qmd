@@ -263,9 +263,7 @@ out of it is under "Text, OCR, and machine learning" below.
 The legacy SSDA collection had lived on Harvard's hosted Dataverse. In 2018 the DSC stood up a
 local UCLA instance, chosen for the same reasons the archive had chosen Dataverse in the first
 place: DDI metadata, the ability to restrict licensed data, and a curation ladder from
-self-service deposit to fully mediated. The DSC wired it to UCLA single sign-on and DOI minting.
-In Dennis's account it was also aligned with the California Digital Library's preservation service; the
-arrangement and its dates are not documented here. Research groups run their own branded
+self-service deposit to fully mediated. The DSC wired it to UCLA single sign-on and DOI minting. Research groups run their own branded
 sub-collections inside it with DSC training, and the Library uses it to manage discovery and
 access for data it buys.[@dennisEtal2021] One deliberate choice was to harvest the legacy SSDA
 collection into the discovery layer rather than migrate it right away: keep it working first,
