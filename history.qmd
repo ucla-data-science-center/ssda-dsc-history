@@ -198,14 +198,10 @@ Roper Public Opinion Research Center, and local holdings to UCLA researchers
 computer applications to political data." No source found so far says why he founded the archive
 in 1961 in particular, and Heinz Eulau's detailed 1999 memorial of Marvick never mentions it.[^eulau]
 
-The next year UCLA was among the founding member institutions of ICPSR. That is confirmed
-against the primary document: Warren Miller's August 1962 memo to Rensis Likert lists
-"University of California at Los Angeles" among the members "as of July 30, 1962."[^miller-memo]
-Two details often attached to it are shakier. The archive's own account says there were eight
-founding members and that UCLA joined "through [Marvick's] efforts," but Miller's memo lists 21
-institutions, and no document found so far gives Marvick a formal role in the founding. His
-documented ICPSR service begins on its governing board in 1964. The reasoning is in the
-companion's [open discrepancies](history-companion.html#open-discrepancies).
+The next year UCLA was among the founding member institutions of ICPSR. Warren Miller's August
+1962 memo to Rensis Likert lists "University of California at Los Angeles" among the members
+"as of July 30, 1962."[^miller-memo] Marvick's documented ICPSR service begins on its governing
+board in 1964.
 
 
 [^rice-table]: The table lists Roper (1957), Berkeley (1958), and GESIS (1960) before UCLA. It mixes data
@@ -215,7 +211,11 @@ gives 1947 as its own founding year, and the German date belongs to the Central 
 [^miller-memo]: Warren E. Miller, memo to Rensis Likert, August 1962, listing member institutions as of July 30, 1962, a primary document rather than a later
 description of it. Cross-checked against Erik Austin's ICPSR founding-members list. The "8 members" and
 "through his efforts" phrasing is from the SSDA collection's "About" page on Harvard's
-Dataverse, written by Stephenson.
+Dataverse, written by Stephenson. Two details often attached to the membership are shakier. That
+account says there were eight founding members and that UCLA joined "through [Marvick's]
+efforts," but Miller's memo lists 21 institutions, and no document found so far gives Marvick a
+formal role in the founding. See the companion's
+[open discrepancies](history-companion.html#open-discrepancies).
 
 [^eulau]: Heinz Eulau, "Good-bye to Two Dear Friends: Warren Miller and Dwaine Marvick, A
 Personal Memoir," 1999.
@@ -242,14 +242,14 @@ The SRC's main data product in this decade was the Los Angeles Metropolitan Area
 (LAMAS): ten waves, 1970–1976, a shared omnibus survey run about twice a year with questions
 submitted by different researchers [@stilesStephenson2008; @pawlockiStephenson1988].
 
-The decade's clearest mark came from outside the archive. Around 1970 the UCLA Library's Public
-Affairs Service, under Mary Ryan, bought 1970 census tapes from DUALabs. It was the Library's
+The UCLA Library began acquiring numeric data separately around 1970. Its Public Affairs
+Service, under Mary Ryan, bought 1970 census tapes from DUALabs. It was the Library's
 first move into numeric data, and it was cited nationally as an early case of a library taking
 on machine-readable data [@roweRyan1974; @dodd1982].
 
 [^fielder]: The "1964, under Eve Fielder" claim comes from the archive's own Dataverse-page text,
-written by Stephenson, and is repeated in 2017 internal presentations. The conflicting obituary
-date turned up in a July 2026 research pass through published sources. See the companion's
+written by Stephenson, and is repeated in 2017 internal presentations. It conflicts with
+her obituary, which gives 1976. See the companion's
 [open discrepancies](history-companion.html#open-discrepancies).
 
 
@@ -257,12 +257,12 @@ date turned up in a July 2026 research pass through published sources. See the c
 
 The Institute for Social Science Research (ISSR) was established in 1974 under founding
 director Howard E. Freeman, a medical sociologist [@stilesStephenson2008]. The SRC and its
-archival data library came under ISSR, but the date of that transfer is not settled: one
-research pass puts it in 1976 (see the note on the 1977 date below). **In 1977** Associate Director Donald Treiman took the library that had
-run "on a reference-room basis only," designed a research-support framework for it (working
-alongside a project across its whole life cycle, still the archive's stated mission decades
-later), and formalized it as a named service unit, the Social Science Data Archive (SSDA), with
-its own Data Archivist line [@stilesStephenson2008; @pawlockiStephenson1988]. An OECD
+archival data library came under ISSR, but the date of that transfer is not settled (see the note on the 1977 date below). **In 1977**
+Associate Director Donald Treiman took the library that had run "on a reference-room basis only"
+and formalized it as a named service unit, the Social Science Data Archive (SSDA), with its own
+Data Archivist line [@stilesStephenson2008; @pawlockiStephenson1988]. He also designed a
+research-support framework for it: working alongside a project across its whole life cycle, still
+the archive's stated mission decades later [@stilesStephenson2008]. An OECD
 international directory dates the "ISSR Data Archive at UCLA" to December 1977.[^issr-1977]
 
 So 1977 is when the archive was named and staffed, not when it was founded. The work ran without
@@ -272,9 +272,9 @@ directly or to the SRC within it (see the companion's
 [open discrepancies](history-companion.html#open-discrepancies)).
 
 [^issr-1977]: *Social Sciences for a Digital World* (OECD, 2000), an international directory that
-dates the ISSR Data Archive at UCLA to December 1977. The same July 2026 research pass also
-separates a 1976 step, the SRC being
-taken into ISSR, from the December 1977 step, SSDA being formally established as a named unit.
+dates the ISSR Data Archive at UCLA to December 1977. Published sources also separate a 1976
+step, the SRC being taken into ISSR, from the December 1977 step, SSDA being formally established
+as a named unit.
 
 
 ## 1977-2014: The archive becomes a campus data service
@@ -290,10 +290,9 @@ From 1977 to 2014 the archive went through three arrangements.[^three-subperiods
   source records a formal dissolution of the parent institute, and the reporting line up to the
   2014 transfer is unresolved.
 
-Around 1980 the flow ran the other way from the rest of this history. When the UCLA Library
-decided not to buy the 1980 census tapes, ISSR and SSDA took them on, with the support and
+When the UCLA Library decided not to buy the 1980 census tapes, ISSR and SSDA took them on, with the support and
 storage that came with them [@stilesStephenson2008]. Numeric-data stewardship moved from the
-Library to the archive, the reverse of what would happen in 2014.
+Library to the archive, the reverse of the 2014 transfer.
 
 The recurring survey work carried on throughout, renamed and reshaped: the Southern California
 Social Survey (SCSS), then the Los Angeles County Social Survey (LACSS), which ran at least
@@ -315,25 +314,27 @@ Shirley Lane, who had come from the UCLA Research Library's machine-readable 197
 
 *From the archive's own newsletter, about 1979, as photographed for a 2017 Library staff presentation.*
 
-Elizabeth "Libbie" Stephenson is the era's through-line. ICPSR's retirement profile dates her UCLA
-start to about 1977, and she is documented as staff and later Director through the 2014 transfer,
-retiring in 2016 [@pawlockiStephenson1988; @stephenson2013dodd; @dotyEtal2014].[^stephenson] Her
-long run of work on bibliographic control, with Sue Dodd's scholarship, IASSIST, and ICPSR, was
+Elizabeth "Libbie" Stephenson worked at the archive from about 1977 until her retirement in 2016.
+ICPSR's retirement profile dates her UCLA start to about 1977, and she is documented as staff and
+later Director through the 2014 transfer [@pawlockiStephenson1988; @stephenson2013dodd; @dotyEtal2014].[^stephenson]
+
+Her long run of work on bibliographic control, with Sue Dodd's scholarship, IASSIST, and ICPSR, was
 early data-citation practice under an older name: making data properly identified and findable.
-By 2013 SSDA was already testing DDI-Lifecycle, from the Data Documentation Initiative, the international standard for describing
-survey data across its life, and Colectica curation software. The archive also worked across borders on the Intergenerational
-Stratification and Mobility File, built with Harry Ganzeboom of the Free University in Amsterdam
+By 2013 SSDA was already testing DDI-Lifecycle, from the Data Documentation Initiative, the
+international standard for describing survey data across its life, and Colectica curation software.
+
+The archive also worked across borders on the Intergenerational Stratification and Mobility File, built with Harry Ganzeboom of the Free University in Amsterdam
 and Donald Treiman, and funded by the Netherlands Organisation for Scientific Research
 [@stilesStephenson2008].
 
 [^three-subperiods]: The three-subperiod structure rests on the digitized UCLA General Catalogs
-(2003–05, 2005–07, 2009–10, 2010–11, 2011–12, 2013–14), read in a July 2026 research pass. Sears's 1993–2008 ISSR directorship is independently
+(2003–05, 2005–07, 2009–10, 2010–11, 2011–12, 2013–14), Sears's 1993–2008 ISSR directorship is independently
 confirmed. Freeman's and Brewer's exact terms, and the date of the ISSR-to-ISR rename, are still
-soft; operational staff named in that pass are listed in the companion's
+soft; operational staff named in them are listed in the companion's
 [roster](history-companion.html#roster).
 
 [^newsletter]: Photographed excerpts of an SSDA newsletter from about 1979, embedded in a 2017
-internal Library presentation. Jamie Jamison confirmed to Tim
+internal Library presentation. Jamie Jamison confirmed to Dennis
 directly that "Gina Jamison" is her.
 
 [^stephenson]: ICPSR's own materials, including its retirement profile, put her retirement
@@ -346,9 +347,8 @@ IASSIST article independently documents her as staff by 1986.
 
 **The 2014 transfer agreement** (effective 2014, executed 2015) moved SSDA from the Social
 Sciences Division to the UCLA Library. It carried 2.0 FTE (full-time equivalent staff positions) with about $245K in permanent funds covering the two positions' salary and
-benefits, plus about $29K in separate permanent funds for subscriptions (ICPSR, Roper, UC
-Berkeley/SDA, Colectica/Algenta). A separate,
-small foundation gift fund came too: the Data Archive Purchase Fund (fund no. 604970/56972),
+benefits, plus about $29K in separate permanent funds for data subscriptions.[^transfer-detail] A separate,
+small foundation gift fund came too: the Data Archive Purchase Fund,
 set up in the Social Sciences division to support the archive. Elizabeth Stephenson and Jina "Jamie" Jamison came across with it
 [@uclaSsdaMou2014]. Its stated purpose was to "expand access to the archive's expertise while
 modernizing its services." It also carried a consultation clause: if the Library later made
@@ -372,6 +372,9 @@ SSDA became a named component of it. Todd Grappone, then the Library's AUL for D
 Initiatives and IT, handled the 2014 transfer, coined the "Data Science Center" name, and helped
 design the 2018 service model.[^grappone]
 
+[^transfer-detail]: The subscriptions were ICPSR, Roper, UC Berkeley/SDA, and Colectica/Algenta. The
+Data Archive Purchase Fund is fund no. 604970/56972 [@uclaSsdaMou2014].
+
 [^tim-hire]: Tim Dennis, personal account, 2026-08-09.
 
 [^grappone]: Tim Dennis, personal account. Grappone's role in the 2014 transfer and the 2018
@@ -390,25 +393,22 @@ that kept it running. Dennis directed the unit throughout, so the chapter rests 
 records; project inventories and career detail are in the companion's
 [2018–present detail](history-companion.html#dsc-era-detail).
 
-### Researchers arrived with material the survey archive was never built for
+### New research materials and services
 
 Survey files still came in. By the early 2020s researchers were also bringing national voter
 files too large and too restricted to download, drone and aerial imagery, point clouds (millions
 of measured 3D points that together model an object or a landscape), handwritten tables that no
 standard text-recognition software could read, and research code with no license. Geography was
 the largest single departmental audience for DSC workshops from 2020 to April 2024, and DSC ran the campus ArcGIS Online
-mapping platform, which grew past 7,000 accounts. That ended when the unit's GIS librarian left for a
-faculty position in August 2024; the position has not been filled.[^gis]
-
-Four cases show how DSC handled that range. Each starts with a stewardship problem and ends with
-what stayed usable.
+mapping platform, which grew past 7,000 accounts. The unit's GIS librarian left for a
+faculty position in August 2024, and the position has not been filled.[^gis]
 
 [^gis]: GIS workshop and consultation figures and the ArcGIS account totals: DSC statistics and
 Tim Dennis's Data Summary, 2023–2025, cross-checked against an OARC governance report (Dec 2025).
 The fuller spatial-data account is in the companion's
 [2018–present detail](history-companion.html#dsc-era-detail).
 
-### The collections kept working, and the curation kept going, under a new name
+### UCLA Dataverse and data curation
 
 The legacy SSDA collection lived on Harvard's hosted Dataverse, a widely used open-source
 repository for research data, and the archive's policies, terms, and deposit practice were
@@ -430,7 +430,7 @@ script in place, and walked depositors through collections and DOIs.
 By 2026 UCLA Dataverse listed
 about 1,390 released datasets. About 376 were deposited and hosted directly at UCLA. About 1,014
 were legacy SSDA records harvested into UCLA's search from the older collection, not new deposits.
-A broader count of about 1,600 also includes unreleased drafts and restricted deposits.[^dataverse-count] Reuse is harder to count: some repository records link to related
+A broader count of about 1,600 also includes records beyond the released datasets, such as drafts; the summary does not itemize the difference.[^dataverse-count] Reuse is harder to count: some repository records link to related
 publications, but those links are incomplete and cannot measure total reuse.
 
 The curation continued too, though no longer under the SSDA name. DSC did not publish new studies
@@ -473,16 +473,17 @@ curated by Library staff; together that is roughly 1,390 released datasets. The 
 the Data Summary's broader count, which adds drafts and restricted deposits. Release status and
 access restriction are separate things: restricted files can sit inside a released dataset, and the
 Summary does not itemize the 213 records in the gap. UCLA's dashboard figure for the directly
-deposited slice was about 377 in August 2026. The 571 datasets in the chart under
+deposited slice was about 377 in August 2026. The 571 dataset records in the chart under
 [Evidence of use](#evidence-of-use) are a third scope: the historical sub-collection on Harvard's
 Dataverse (`ssda_ucla`), pulled by search API on 2026-08-09, which includes 10 guide pages. The
 [chart methods](history-companion.html#chart-methods) give the full extraction. Repository defense, reuse tracing, and hosted-collection detail are in the companion's
 [2018–present detail](history-companion.html#dsc-era-detail).
 
-### Restricted voter data got a governed place to be analyzed
+### Restricted data and Redivis
 
-Some of the most sought-after data could not be handed out at all. A national voter file, or a
-dataset that merges records protected under FERPA (the Family Educational Rights and Privacy Act, on student records) or HIPAA (the Health Insurance Portability and Accountability Act, on health records), can
+Some of the most sought-after data could not be handed out at all. Researchers needed a way to
+analyze restricted data without receiving downloadable copies. A national voter file, or a
+dataset that merges records protected under FERPA or HIPAA, can
 be used only inside an environment that enforces who sees what. UCLA's medical enterprise had
 that through Mednet, its computing environment, which offered HIPAA-level services such as a
 HIPAA-compliant Box. The rest of campus had no access to Mednet, and outside the medical enterprise UCLA
@@ -497,8 +498,8 @@ governed service in January 2023. It set up 50 seats with data-use-agreement con
 routine requests would not wait on one person.[^redivis-source]
 
 The main case is the L2 historic voter file, more than 10 TB of national voter history bought
-through the archive's gift fund. It arrived as thousands of fragmented state-level files, too
-large to store locally and too inconsistent to analyze. DSC assembled it into one
+through the archive's gift fund. It arrived as thousands of fragmented state-level files that had to be
+assembled before anyone could analyze them. DSC assembled it into one
 version-controlled national dataset, published with its own DOI (UCLA Library, *L2 Voter History
 and Demographic Dataset*, 2023, doi:10.60603/D37P4R) and presented at FORCE11 2024 by Redivis's
 CEO and Graham Straus, the doctoral student who curated it. Straus put the stewardship point
@@ -510,8 +511,7 @@ Yes!"
 Researchers in several departments use it, on election administration, gentrification,
 Latino voting, and health and voting. Processing recorded on UCLA's Redivis platform as a whole
 grew from 444 GB in its first year to 2.9 PB (petabytes) in 2024. That measures computation
-across the platform, not storage and not the voter file alone; the data held is about 20 TB. The
-scholarship belongs to the researchers. DSC supplied the environment, the agreements, and the
+across the platform, not storage and not the voter file alone; the data held is about 20 TB. DSC supplied the environment, the agreements, and the
 curated dataset.
 
 [^mednet]: Tim Dennis's account, 2026-09-27. The claim is limited to campus-wide
@@ -521,15 +521,13 @@ services outside the medical enterprise; it does not cover departmental arrangem
 Achievements and Data Summary, 2023–2025, self-reported. The DOI, the FORCE11 presentation
 (Mathews & Straus 2024, doi:10.5281/zenodo.13181256), and the publication venues are the
 independently checkable parts. Launch: piloted 2022, governed service launched January 2023
-(confirmed by Tim 2026-09-02; reconciles the July-2022 / January-2023 sources).
+(confirmed by Dennis 2026-09-02; reconciles the July-2022 / January-2023 sources).
 
 ### OCR turned scanned pages into data
 
-A great deal of research evidence sits in scanned images that no one can search or count:
+A great deal of research evidence sits in scanned images that ordinary tools cannot search or count:
 handwritten tables, printed statistical series, text in scripts ordinary OCR (optical character
-recognition, the software that turns an image of a page into text) reads badly. Getting usable
-text out of them is the old archival job of making a source accessible, applied to a new kind of
-source.
+recognition, the software that turns an image of a page into text) reads badly.
 
 The projects came from researchers. For scanned Japanese documents about atomic-bomb survivors,
 the team compared six tools to find one that could read dense historical Japanese. Handwritten
@@ -550,7 +548,7 @@ and what each project produced, are still being documented; see the companion's
 workstation, and the text-analysis teaching line are in the companion's
 [2018–present detail](history-companion.html#dsc-era-detail).
 
-### 3D capture needed a way for others to open the results
+### 3D capture and access
 
 In 2018 DSC named three areas to grow into as it added staff: GIS, augmented and virtual reality,
 and machine learning.[@dennisEtal2021] The second came through Doug Daniels, who had joined the
@@ -616,14 +614,14 @@ Knowledge Group and co-chairing the international IIIF 3D Community Group, tied 
 how other institutions preserve 3D data. The full project list is in the companion's
 [Daniels inventory](history-companion.html#daniels-inventory).
 
-### Teaching spread the skills further than a small staff could reach
+### Teaching and the Carpentries
 
 With two staff and tens of thousands of potential learners, the unit joined The Carpentries in
 2017, a nonprofit that trains volunteer instructors to teach foundational coding and data skills,
-and used the membership to build an instructor community rather than hire one. Tim founded UCLA
+and used the membership to build an instructor community rather than hire one. Dennis founded UCLA
 Carpentries in 2018. By the two January 2020 workshops, campus volunteers trained through the
 program were leading the teaching and DSC staff were mostly helping. COVID then made in-person
-cross-campus training impossible and virtual coordination cheap, and in 2020 Tim co-founded the
+cross-campus training impossible and virtual coordination cheap, and in 2020 Dennis co-founded the
 systemwide UC Carpentries network with Berkeley, San Diego, Santa Barbara, Merced, and Riverside.
 The joint series recorded 1,036 attended seats in 2024 and 637 in 2025 across UCLA and partner
 campuses (seats are counted per session, not per person; definitions are on the evidence site's
@@ -638,9 +636,9 @@ management plans, and later machine learning followed demand.
 Consulting widened the same way. From 2023 through 2025 DSC recorded 785 scheduled
 consultations, 156 service-desk tickets, and 234 tracked project tasks. The categories
 describe different kinds of work and should be read separately. Over those years the work shifted
-from single appointments toward project support that ran for months.[^consults] An IMLS grant (RE-252335-OLS-22, $237,839, Tim as Project Director)
+from single appointments toward project support that ran for months.[^consults] An IMLS grant (RE-252335-OLS-22, $237,839, Dennis as Project Director)
 [@imls-re252335] treated course material as a citable research output: 15 peer-reviewed
-open-science lessons, each with a DOI and contributor credits, built by 27 authors. Tim's own
+open-science lessons, each with a DOI and contributor credits, built by 27 authors. Dennis's own
 Carpentries, open-science, and open-source leadership is in the companion's
 [2018–present detail](history-companion.html#dsc-era-detail).
 
@@ -649,7 +647,7 @@ tasks (Trello cards), from LibInsight, Jira, and Trello exports compiled for a 2
 is conservative, since not every interaction was logged, and the three are not added together
 because one project can span many consultations and tasks.
 
-### Staff never grew in proportion; students and redesigned jobs filled the gap
+### Staffing and DataSquad
 
 Between January 2020 and February 2026, datasets deposited directly in UCLA Dataverse went from 9
 to about 376. Staff grew far
@@ -693,7 +691,7 @@ model. The specific position histories rest partly on Dennis's account; exact ti
 dates for some positions are still being confirmed (companion,
 [open questions](history-companion.html#open-questions)).
 
-### Paying for the systems, and for the data
+### Funding platforms and collections
 
 The repository and several shared platforms relied on cloud services. UCLA Dataverse runs on Amazon Web Services, with
 about 5.4 TiB of files, counting replication, as of May 2025; the point-cloud service has its own AWS server; Redivis is
@@ -746,20 +744,19 @@ curating or advising in depth when a project needed it.
 - UCLA Dataverse, the open route, started in 2018. Dennis and Jamison ran it from top to bottom: setup, accounts (made by
   hand for collaborators outside UCLA), DOIs, support, and the upkeep that keeps it running. Most researchers needed only
   that. For some projects Jamison went further, meeting with the team and advising on curation practice.
-- ICPSR, usually the most reputable route. ICPSR curates to the level of individual variables, which DSC did not.
+- ICPSR, the national route. ICPSR curates to the level of individual variables, which DSC did not.
   DSC helped projects prepare, and Jamison met with the TransPop and COVID Behind Bars teams during curation.
 - Redivis, the governed route, for data that could not be handed out. DSC curated the L2 voter files itself.
 
 Counts below are what public indexes reported on 28 October 2026. They are floors, not totals: an index misses
 uncited use, and a file download is not a user.
 
-### As enabler: high-profile works made possible by the platform
+### Research published with UCLA Dataverse support
 
-The researchers' own work, not the archive's, made these visible. UCLA Dataverse made it possible to publish and
-cite the data, in atmospheric and planetary science, earthquake engineering, and radio engineering. They are ordered by
+The researchers' own work, not the archive's, made these visible. UCLA Dataverse hosted and gave citable DOIs to the data, in atmospheric and planetary science, earthquake engineering, and radio engineering. They are ordered by
 how often the article they support has been cited.
 
-| Dataset | Article it supports | Evidence for the data | DSC role |
+| Dataset | Article it supports | Dataset citations and file downloads | DSC role |
 |---|---|---|---|
 | [Replication data, Moon nighttime temperature and rock abundance](https://doi.org/10.25346/S6/LFAVXU) (Tyler Powell) | Powell and others, [*JGR Planets*, 2023](https://doi.org/10.1029/2022JE007532), cited 57 times | 5 citations (DataCite), 7 (OpenAlex); 2,410 file downloads | Platform |
 | [Global Atmospheric Rivers Database v4](https://doi.org/10.25346/S6/ZSW7UN) (Bin Guan) | Guan and Waliser, [*Scientific Data*, 2024](https://doi.org/10.1038/s41597-024-03258-4), cited 37 times | 12 citations (DataCite), 13 (OpenAlex); 8,394 file downloads | Platform, plus Jamison's advice on curation |
@@ -769,10 +766,10 @@ how often the article they support has been cited.
 
 ### As partner: social science data that Jamison helped curate
 
-These are closer to this history's own subject. In each, Jamison supported the deposit, and the work reached beyond the
+In each, Jamison supported the deposit, and the work reached beyond the
 platform.
 
-| Dataset | Evidence | DSC role |
+| Dataset | Dataset citations and file downloads | DSC role |
 |---|---|---|
 | [Litigation Database](https://doi.org/10.25346/S6/XJHFYD) (COVID Behind Bars) | 4,785 file downloads across 1,062 files | Platform, plus Jamison's support |
 | [Autopsy Analysis of Deaths in Los Angeles County Jail](https://doi.org/10.25346/S6/JOOUYM) and its [protocol](https://doi.org/10.25346/S6/C6CSOZ) | 1 citation each; 63 and 127 file downloads | Platform, plus consultation and deposit support |
@@ -781,7 +778,7 @@ platform.
 
 ### ICPSR and Redivis
 
-| Route | Dataset | What the archive did | Evidence of use |
+| Route | Dataset | What the archive did | Citations to the study DOI |
 |---|---|---|---|
 | ICPSR | [Generations](https://doi.org/10.3886/ICPSR37166.v2) (ICPSR 37166) | Curation support, with Jamison meeting the team | 22 citations (OpenAlex), 12 (DataCite) |
 | ICPSR | [TransPop](https://doi.org/10.3886/ICPSR37938.v1) (ICPSR 37938) | Curation support, with Jamison meeting the team | 6 citations (OpenAlex), 10 (DataCite) |
@@ -811,12 +808,12 @@ contributed to research that others produced.
 
 ### Older survey data: what survives and what was cited
 
-The chart below counts the 571 SSDA datasets still in the Harvard Dataverse collection by the
+The chart below counts the 571 SSDA dataset records still in the Harvard Dataverse collection by the
 survey year in each title. It shows which decades today's surviving collection represents. It
 does not show when the archive acquired, described, or worked on those datasets, or how busy the
 archive was in a given decade: a survey fielded in the 1970s may have arrived years later, and
 the counts reflect what survived and was described well enough to date. About two-thirds of all
-571 (374) come from surveys fielded between the 1970s and the 1990s.
+571 records (374) come from surveys fielded between the 1970s and the 1990s.
 
 ::: {.content-visible when-format="pdf"}
 | Decade of survey year | Surviving datasets |
@@ -830,7 +827,7 @@ the counts reflect what survived and was described well enough to date. About tw
 | Before 1960 | 15 |
 | No survey year in title | 21 |
 
-*Survey years represented in the surviving SSDA collection: 571 datasets in the Harvard Dataverse SSDA collection, grouped by the survey year in each title. Shows the age profile of today's holdings, not when the archive acquired or worked on the data. Method in the companion.*
+*Survey years represented in the surviving SSDA collection: 571 dataset records in the Harvard Dataverse SSDA collection, grouped by the survey year in each title. Shows the age profile of today's holdings, not when the archive acquired or worked on the data. Method in the companion.*
 :::
 
 ::: {.content-visible when-format="html"}
@@ -867,7 +864,7 @@ body.quarto-dark .ssda-bar-chart {
 .ssda-bar-chart .chart-title { font-weight: 600; margin: 0 0 6px; color: var(--text-primary); }
 .ssda-bar-chart figcaption { font-size: 12px; color: var(--text-muted); margin-top: 8px; max-width: 560px; }
 </style>
-<svg viewBox="0 0 560 280" role="img" aria-label="Bar chart: survey years represented in the 571 surviving SSDA datasets, by decade: 1960s 69, 1970s 124, 1980s 120, 1990s 130, 2000s 87, 2010s 5; plus 15 from before 1960 and 21 with no survey year in the title">
+<svg viewBox="0 0 560 280" role="img" aria-label="Bar chart: survey years represented in the 571 surviving SSDA dataset records, by decade: 1960s 69, 1970s 124, 1980s 120, 1990s 130, 2000s 87, 2010s 5; plus 15 from before 1960 and 21 with no survey year in the title">
   <line x1="30" y1="235" x2="530" y2="235" stroke="var(--baseline)" stroke-width="1.5"/>
   <rect x="42" y="123.5" width="24" height="111.5" rx="4" fill="var(--series-1)"/>
   <text x="54" y="113" class="bc-value" text-anchor="middle">69</text>
@@ -888,7 +885,7 @@ body.quarto-dark .ssda-bar-chart {
   <text x="474" y="216" class="bc-value" text-anchor="middle">5</text>
   <text x="474" y="252" class="bc-cat" text-anchor="middle">2010s</text>
 </svg>
-<figcaption>Survey years represented in the surviving SSDA collection: 571 datasets in the Harvard Dataverse SSDA collection, grouped by the survey year in each title (not the Dataverse "published" date, a uniform 2015–2018 migration artifact). The bars show the age profile of today's holdings, including what survived and was described well enough to date. They do not show when the archive acquired or worked on the data, or how busy it was in any decade. Method in the companion's <a href="history-companion.html#chart-methods">chart methods</a>. The six decades plotted hold 535 of the 571. Another 15 date from the 1940s and 1950s, and 21 titles carry no survey year (10 of those are guide pages, not surveys). A title that spans several years is assigned to its last year.</figcaption>
+<figcaption>Survey years represented in the surviving SSDA collection: 571 dataset records in the Harvard Dataverse SSDA collection, grouped by the survey year in each title (not the Dataverse "published" date, a uniform 2015–2018 migration artifact). The bars show the age profile of today's holdings, including what survived and was described well enough to date. They do not show when the archive acquired or worked on the data, or how busy it was in any decade. Method in the companion's <a href="history-companion.html#chart-methods">chart methods</a>. The six decades plotted hold 535 of the 571 records. Another 15 date from the 1940s and 1950s, and 21 titles carry no survey year (10 of those are guide pages, not surveys). A title that spans several years is assigned to its last year.</figcaption>
 </div>
 ```
 :::
@@ -905,13 +902,13 @@ Where these surveys can be traced, they were still being used decades later, in 
 
 ### Selected contemporary work and its evidence
 
-What the post-2018 infrastructure carried. The middle column is the researchers' work; the
+The middle column is the researchers' work; the
 right-hand column says what connects DSC to it, and how firm that connection is.
 
 | DSC contribution | Research or public output | Basis for the connection |
 |---|---|---|
 | Licensed Redivis, ran the compliance review, and curated the L2 national voter file | Research across several departments using L2 voter data | The UCLA Redivis dataset DOI (doi:10.60603/D37P4R) and FORCE11 2024 presentation document DSC's curated version; DSC records list related publications, but use of that specific version has not been verified paper by paper |
-| Led an IMLS open-science grant (Tim as Project Director) | 15 peer-reviewed open-science lessons, each with a DOI | Federal award record (RE-252335-OLS-22) and the public lesson repositories |
+| Led an IMLS open-science grant (Dennis as Project Director) | 15 peer-reviewed open-science lessons, each with a DOI | Federal award record (RE-252335-OLS-22) and the public lesson repositories |
 | DataSquad and DSC support for Carceral Ecologies (Nicholas Shapiro): a rebuilt processing pipeline for helicopter-surveillance data, a hosted R server, and ICPSR deposit advice | The lab's research on police helicopter surveillance, covered by the *LA Times*, *The New Yorker*, and *Bloomberg* | Shapiro's own account of DSC's role and DSC project and consultation records; the lab's autopsy dataset on UCLA Dataverse (2023) and ICPSR (study 38958, 2024), which documents hosting and deposit support, not the pipeline; the press covered the lab's research, not DSC |
 | DataSquad data integration, analysis, and visualization for the BioCritical Studies Lab (Terence Keel), and a lab collection on UCLA Dataverse | The lab's deaths-in-custody datasets, published on UCLA Dataverse (2025), including the autopsy data behind *The Coroner's Silence*; the lab's research was recognized in UCLA's 2024 Public Impact Research Awards | Public Dataverse DOIs (e.g., doi:10.25346/S6R7CHCI) and DSC project records; the award recognizes the lab's research |
 | Daniels's 3D scan of the "Boat of Hope" for the Refugee Material Culture Initiative (Kelly Nguyen) | The Vietnamese Heritage Museum's public 3D narrative, hosted on pointcloud.ucla.edu | The public narrative on DSC's server; the initiative's page on Daniels |
@@ -925,8 +922,8 @@ center, a research institute, a standalone archive in the Social Sciences divisi
 Library. Some things moved with it each time. The Los Angeles surveys of the 1970s through the 2000s,
 with their codebooks, went from tape to Harvard's Dataverse and are searchable through UCLA's own
 repository. UCLA was a founding member of ICPSR in 1962, and the archive still held the ICPSR and
-Roper Center subscriptions for the campus when it moved to the Library in 2014. How a dataset was
-built and what a variable meant in 1974 lived largely in people: Jamie Jamison is named in an archive
+Roper Center subscriptions for the campus when it moved to the Library in 2014. Staff kept the codebooks,
+documentation, and deposit practice that explained how a dataset was built and what a variable meant. Jamie Jamison is named in an archive
 newsletter from about 1979 and still runs the repository as of October 2026, having come across with
 the archive in 2014. The 2014 transfer agreement also carried an obligation. If there are substantial
 changes to the archive's operations within the Library, the Library and the Social Sciences Division
@@ -940,8 +937,9 @@ clouds, and handwritten tables were hard to analyze without OCR.
 
 Some of these duties nearly lapsed. Around 1980 the Library declined the 1980 census tapes and the
 archive took them on. After 2024 the campus ArcGIS platform had no assigned administrator. A
-restricted dataset stays usable only while someone administers its agreement, and a repository's
-identifiers resolve only while someone maintains them.
+restricted dataset stays usable only while someone administers its agreement. Keeping datasets
+accessible requires platform maintenance, and keeping their identifiers useful requires current
+landing pages and metadata.
 
 ## Methods and limitations
 
@@ -968,7 +966,7 @@ was first found in internal review documents. It appears here only where press c
 records, publication venues, or grant award pages back it up, or where the note marks it as
 self-reported. Impact figures follow the Research Enabled by DSC site's
 [claim register](https://github.com/ucla-data-science-center/dsc-stats-reports/blob/main/claim-register.md),
-which records the approved wording for each case.
+which records the sources, definitions, and unresolved claims for each case.
 
 The [companion](history-companion.html) lists the gaps and contested points in its
 [open discrepancies](history-companion.html#open-discrepancies) and
@@ -990,7 +988,7 @@ Numbered notes appear at the first citation of each source.
 The full evidence base, with per-claim detail and verification status, is held in the authors'
 private working files. Published sources are listed above; the research site's
 [claim register](https://github.com/ucla-data-science-center/dsc-stats-reports/blob/main/claim-register.md)
-records the approved wording and source for figures the two sites share.
+records the sources, definitions, and unresolved claims for figures the two sites share.
 
 ## How to cite {#how-to-cite}
 
