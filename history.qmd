@@ -62,8 +62,8 @@ continued was the job of keeping that data findable and usable for the next rese
 ## About this account
 
 Tim Dennis directed the archive and then the Data Science Center from 2017 through 2026. Jina "Jamie"
-Jamison, the Data Collections Manager, is a co-author. We both took part in the recent years, so those
-chapters are participants' accounts, and the notes say where a claim rests on one of us. See
+Jamison, the Data Collections Manager, is a co-author. We both worked through the recent years, so those
+chapters are participants' accounts, and the notes mark each claim that rests on one of us. See
 [The authors' position](#the-authors-position). The [companion document](history-companion.html) holds
 the roster, project lists, chart methods, and open questions.
 
@@ -919,21 +919,25 @@ right-hand column says what connects DSC to it, and how firm that connection is.
 Since 1961 someone at UCLA has been responsible for research data after the study that produced
 it ended. Five institutional homes held that responsibility in turn: a faculty archive, a survey
 center, a research institute, a standalone archive in the Social Sciences division, and the
-Library. Some things moved with it each time. The Los Angeles surveys of the 1970s through the 2000s,
-with their codebooks, went from tape to Harvard's Dataverse and are searchable through UCLA's own
-repository. UCLA was a founding member of ICPSR in 1962, and the archive still held the ICPSR and
-Roper Center subscriptions for the campus when it moved to the Library in 2014. Staff kept the codebooks,
-documentation, and deposit practice that explained how a dataset was built and what a variable meant. Jamie Jamison is named in an archive
-newsletter from about 1979 and still runs the repository as of October 2026, having come across with
-the archive in 2014. The 2014 transfer agreement also carried an obligation. If there are substantial
-changes to the archive's operations within the Library, the Library and the Social Sciences Division
-"should meet to discuss and ensure the continuation of College faculty's access to the services
-provided by Social Sciences Data Archives."
+Library.
 
-The companion records the gaps in positions, agreements, and services. What changed most over the
-decades was the material. Survey files needed codebooks and a reference room, restricted national
-data needed a governed computing environment, a browser viewer lowered the barrier to using point
-clouds, and handwritten tables were hard to analyze without OCR.
+Some things moved with it each time. The Los Angeles surveys of the 1970s through the 2000s,
+with their codebooks, went from tape to Harvard's Dataverse and are searchable through UCLA's own
+repository. UCLA was a founding member of ICPSR in 1962. When the archive moved to the Library in
+2014, it still held the campus ICPSR and Roper Center subscriptions. Staff kept the codebooks,
+documentation, and deposit practice that explained how a dataset was built and what a variable
+meant. Jamie Jamison is named in an archive newsletter from about 1979, came across with the
+archive in 2014, and still runs the repository as of October 2026.
+
+The 2014 transfer agreement carried an obligation. If there are substantial changes to the
+archive's operations within the Library, the Library and the Social Sciences Division "should meet
+to discuss and ensure the continuation of College faculty's access to the services provided by
+Social Sciences Data Archives."
+
+What changed most was the material. Survey files needed codebooks and a reference room. Restricted
+national data needed a governed computing environment. A browser viewer lowered the barrier to
+using point clouds. Handwritten tables were hard to analyze without OCR. The companion records the
+gaps in positions, agreements, and services.
 
 Some of these duties nearly lapsed. Around 1980 the Library declined the 1980 census tapes and the
 archive took them on. After 2024 the campus ArcGIS platform had no assigned administrator. A
