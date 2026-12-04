@@ -265,8 +265,8 @@ research-support framework for it: working alongside a project across its whole 
 the archive's stated mission decades later [@stilesStephenson2008]. An OECD
 international directory dates the "ISSR Data Archive at UCLA" to December 1977.[^issr-1977]
 
-So 1977 is when the archive was named and staffed, not when it was founded. The work ran without
-a break through the PBA and the SRC. Sources that seem to disagree about 1977 are describing
+So 1977 is when the archive was named and staffed, not when it was founded. SSDA developed from the
+PBA and the SRC's Archival Data Library. Sources that seem to disagree about 1977 are describing
 different parts of the same change; one open question is whether Treiman's unit reported to ISSR
 directly or to the SRC within it (see the companion's
 [open discrepancies](history-companion.html#open-discrepancies)).
@@ -387,9 +387,7 @@ became University Librarian at UC Santa Barbara in July 2025.
 The new name widened the scope; the archive's work carried on under it. Staff grew
 from 2.0 FTE at the 2014 transfer to five by about 2021, mostly by
 redesigning existing Library positions, while the repository, the teaching program, and the
-kinds of material researchers brought all grew. This chapter follows three
-changes: the material researchers brought, what DSC built to steward it, and the people and money
-that kept it running. Dennis directed the unit throughout, so the chapter rests on cited
+kinds of material researchers brought all grew. Dennis directed the unit throughout, so the chapter rests on cited
 records; project inventories and career detail are in the companion's
 [2018–present detail](history-companion.html#dsc-era-detail).
 
