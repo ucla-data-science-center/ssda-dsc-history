@@ -8,7 +8,8 @@ author:
       given: "Jina \"Jamie\""
       family: "Jamison"
     orcid: "0000-0002-5116-5724"
-date: last-modified
+date: 2026-10-28
+date-modified: 2026-12-04
 date-format: "D MMMM YYYY"
 bibliography: references.bib
 csl: chicago-notes-bibliography.csl
@@ -45,7 +46,7 @@ format:
 
 
 ::: {.callout-note}
-This is the October 2026 version, written from public sources and the authors' records. Where a point rests on Tim Dennis's own account, the text says so. Corrections are welcome through the "Report a correction" link in the footer.
+This edition, revised 2026-12-04 from the October 2026 version, is written from public sources and the authors' records. The period covered ends 2026-08-31, and the evidence counts were retrieved 2026-10-28. Where a point rests on Tim Dennis's own account, the text says so. Corrections are welcome through the "Report a correction" link in the footer.
 :::
 
 ## The history in 30 seconds
@@ -61,7 +62,7 @@ continued was the job of keeping that data findable and usable for the next rese
 
 ## About this account
 
-Tim Dennis directed the archive and then the Data Science Center from 2017 through 2026. Jina "Jamie"
+Tim Dennis was hired as Director of SSDA in April 2017 and directed the archive and then the Data Science Center through August 2026. Jina "Jamie"
 Jamison, the Data Collections Manager, is a co-author. We both worked through the recent years, so those
 chapters are participants' accounts, and the notes mark each claim that rests on one of us. See
 [The authors' position](#the-authors-position). The [companion document](history-companion.html) holds
@@ -196,7 +197,7 @@ the Inter-university Consortium for Political and Social Research (ICPSR) itself
 Roper Public Opinion Research Center, and local holdings to UCLA researchers
 [@stilesStephenson2008]. A UC memorial calls Marvick "one of the first advocates and practitioners of
 computer applications to political data." No source found so far says why he founded the archive
-in 1961 in particular, and Heinz Eulau's detailed 1999 memorial of Marvick never mentions it.[^eulau]
+in 1961 in particular.[^eulau]
 
 The next year UCLA was among the founding member institutions of ICPSR. Warren Miller's August
 1962 memo to Rensis Likert lists "University of California at Los Angeles" among the members
@@ -217,8 +218,8 @@ efforts," but Miller's memo lists 21 institutions, and no document found so far 
 formal role in the founding. See the companion's
 [open discrepancies](history-companion.html#open-discrepancies).
 
-[^eulau]: Heinz Eulau, "Good-bye to Two Dear Friends: Warren Miller and Dwaine Marvick, A
-Personal Memoir," 1999.
+[^eulau]: Heinz Eulau's detailed 1999 memorial of Marvick, "Good-bye to Two Dear Friends: Warren Miller
+and Dwaine Marvick, A Personal Memoir," never mentions it.
 
 
 ## 1964-1974: The archive becomes a reference room in a survey center
@@ -309,7 +310,7 @@ Shirley Lane, who had come from the UCLA Research Library's machine-readable 197
 ::: {layout-ncol=2}
 ![Elizabeth Stephenson, then Data Archivist, in the archive's tape collection. Newsletter caption: "It must be here somewhere."](images/newsletter/stephenson-data-tapes.png){fig-alt="Black-and-white photo of Elizabeth Stephenson holding a reel of magnetic tape beside racks of data tapes, with the newsletter's typed caption below."}
 
-![Gina (Jamie) Jamison, then Technical Assistant in the Archive. She left for an MFA and later returned; she still runs the repository as of October 2026.](images/newsletter/jamison-mfa-leaving.png){fig-alt="Black-and-white portrait photo of Gina Jamison with the newsletter's typed caption saying she will receive her Master of Fine Arts and leave ISSR in June."}
+![Gina (Jamie) Jamison, then Technical Assistant in the Archive. She left for an MFA and later returned; she still runs UCLA Dataverse as of October 2026.](images/newsletter/jamison-mfa-leaving.png){fig-alt="Black-and-white portrait photo of Gina Jamison with the newsletter's typed caption saying she will receive her Master of Fine Arts and leave ISSR in June."}
 :::
 
 *From the archive's own newsletter, about 1979, as photographed for a 2017 Library staff presentation.*
@@ -351,9 +352,9 @@ benefits, plus about $29K in separate permanent funds for data subscriptions.[^t
 small foundation gift fund came too: the Data Archive Purchase Fund,
 set up in the Social Sciences division to support the archive. Elizabeth Stephenson and Jina "Jamie" Jamison came across with it
 [@uclaSsdaMou2014]. Its stated purpose was to "expand access to the archive's expertise while
-modernizing its services." It also carried a consultation clause: if the Library later made
-"substantial changes to the operations of Social Sciences Data Archives," it was to meet with the
-Social Sciences Division and keep faculty access intact.
+modernizing its services." It also carried a consultation clause. If the Library decided not to replace one or both of the
+vacant positions, or made "substantial changes to the operations of Social Sciences Data
+Archives," it was to meet with the Social Sciences Division and keep faculty access intact.
 
 In April 2017 Tim Dennis was hired as Director of SSDA, succeeding Stephenson.[^tim-hire] That
 November he presented "Library Data Archive" to UCLA Library staff, already framing 1961 to 2017
@@ -416,8 +417,8 @@ and in 2018 DSC stood up a UCLA instance of Dataverse. It chose Dataverse for th
 archive had chosen it before: support for DDI, the metadata standard for describing survey
 data; the ability to restrict licensed files; and a range of curation from self-service deposit
 to fully mediated. DSC connected it to UCLA single sign-on, to DOIs (the persistent identifiers
-that make a dataset citable), and to preservation through the California Digital
-Library.[@dennisEtal2021]
+that make a dataset citable).[@dennisEtal2021] In Dennis's account it was also aligned with the California Digital
+Library's preservation service; the arrangement and its dates are not documented here.
 
 Rather than migrate the legacy collection immediately, DSC harvested it
 into the new repository's search: keep it working first, move it later.
@@ -428,7 +429,7 @@ script in place, and walked depositors through collections and DOIs.
 By 2026 UCLA Dataverse listed
 about 1,390 released datasets. About 376 were deposited and hosted directly at UCLA. About 1,014
 were legacy SSDA records harvested into UCLA's search from the older collection, not new deposits.
-A broader count of about 1,600 also includes records beyond the released datasets, such as drafts; the summary does not itemize the difference.[^dataverse-count] Reuse is harder to count: some repository records link to related
+A broader administrative count of about 1,600 also includes drafts and, possibly, restricted deposits; the summary does not itemize the difference.[^dataverse-count] Reuse is harder to count: some repository records link to related
 publications, but those links are incomplete and cannot measure total reuse.
 
 The curation continued too, though no longer under the SSDA name. DSC did not publish new studies
@@ -480,9 +481,8 @@ Dataverse (`ssda_ucla`), pulled by search API on 2026-08-09, which includes 10 g
 ### Restricted data and Redivis
 
 Some of the most sought-after data could not be handed out at all. Researchers needed a way to
-analyze restricted data without receiving downloadable copies. A national voter file, or a
-dataset that merges records protected under FERPA or HIPAA, can
-be used only inside an environment that enforces who sees what. UCLA's medical enterprise had
+analyze restricted data, such as a national voter file, without receiving downloadable copies, in
+an environment that enforces who sees what. UCLA's medical enterprise had
 that through Mednet, its computing environment, which offered HIPAA-level services such as a
 HIPAA-compliant Box. The rest of campus had no access to Mednet, and outside the medical enterprise UCLA
 had no equivalent campus-wide service, though individual departments may have had their own
@@ -491,7 +491,7 @@ secure place outside medicine to merge restricted data at scale.[^mednet]
 
 DSC selected and licensed Redivis, a platform for analyzing restricted data in place. It took the
 platform through UCLA's security and third-party risk review (protection levels P3 and P4, the two
-highest in UC's data classification), negotiated access to the restricted datasets, and piloted it
+highest in UC's data classification, in Dennis's account), negotiated access to the restricted datasets, and piloted it
 in 2022. The governed service launched in January 2023 with 50 seats and data-use-agreement
 controls, so routine requests would not wait on one person.[^redivis-source]
 
@@ -726,7 +726,7 @@ That was wrong and was corrected on 2026-09-28. The corpora are listed in UCLA D
 
 ### August 2026: the unit is dissolved
 
-On August 24, 2026, the Library dissolved the Data Science Center as a unit and moved its staff into Research Services. The Library says "the expertise available and services offered remain the same" and that services will be evaluated through the coming year. It has announced two changes: drone lending ends in fall 2026, and DataSquad will no longer run as a coordinated program.[^reorg] The period covered ends August 31, 2026. The only later event recorded here is that on October 5, 2026, the Library posted a new Mercator Geospatial Information and Maps Librarian position, which is a recruitment and not a filled position. This history does not assess the Library's restructure proposal, which its author has not seen.
+On August 24, 2026, the Library dissolved the Data Science Center as a unit and moved its staff into Research Services. The Library says "the expertise available and services offered remain the same" and that services will be evaluated through the coming year. It has announced two changes: drone lending ends in fall 2026, and DataSquad will no longer run as a coordinated program.[^reorg] The period covered ends August 31, 2026. The only later event recorded here is that on October 5, 2026, the Library posted a new Mercator Geospatial Information and Maps Librarian position, which is a recruitment and not a filled position. This history does not assess the Library's restructure proposal, which Dennis has not seen.
 
 [^reorg]: Library management announcement, August 20, 2026, and Library statements to staff, July to September 2026 (available on request); UCLA Library, restructure overview, https://www.library.ucla.edu/about/restructure-overview/ (accessed October 5, 2026); UCLA Library, Mercator Geospatial Information and Maps Librarian, job posting JPF11374, https://recruit.apo.ucla.edu/JPF11374 (accessed October 5, 2026).
 
@@ -927,7 +927,7 @@ repository. UCLA was a founding member of ICPSR in 1962. When the archive moved 
 2014, it still held the campus ICPSR and Roper Center subscriptions. Staff kept the codebooks,
 documentation, and deposit practice that explained how a dataset was built and what a variable
 meant. Jamie Jamison is named in an archive newsletter from about 1979, came across with the
-archive in 2014, and still runs the repository as of October 2026.
+archive in 2014, and still runs UCLA Dataverse as of October 2026.
 
 The 2014 transfer agreement carried an obligation. If there are substantial changes to the
 archive's operations within the Library, the Library and the Social Sciences Division "should meet
@@ -958,7 +958,7 @@ that person. Work done by a team is credited to the team.
 
 The period covered ends on 2026-08-31. We added corrections and first-hand accounts through
 2026-09-29, and one dated postscript (October 5, 2026) follows the last chapter. Last revised
-2026-10-28. To report an error or add context, use the correction link at the foot of each page.
+2026-12-04. To report an error or add context, use the correction link at the foot of each page.
 
 ### How the evidence is handled
 
