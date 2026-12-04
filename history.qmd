@@ -431,6 +431,16 @@ were legacy SSDA records harvested into UCLA's search from the older collection,
 A broader administrative count of about 1,600 also includes drafts and, possibly, restricted deposits; the summary does not itemize the difference.[^dataverse-count] Reuse is harder to count: some repository records link to related
 publications, but those links are incomplete and cannot measure total reuse.
 
+DSC's role differed by route. On UCLA Dataverse, Dennis and Jamison ran the platform from top to bottom:
+setup, accounts (made by hand for collaborators outside UCLA), DOIs, support, and upkeep. Most researchers
+needed only that. For some projects Jamison went further, meeting with the team and advising on curation
+practice. ICPSR was the national route. It curates to the level of individual variables, which DSC did not,
+and DSC helped projects prepare. Redivis, covered below, was the governed route for data that could not be
+handed out. The archive had also released its own survey series to ICPSR. In 2016 to 2018, after the move to
+the Library, Stephenson and Jamison released nine of the ten Los Angeles Metropolitan Area Surveys from 1970
+to 1976 that a DOI search finds, and the Los Angeles County Social Survey for 1992 to 1995, plus a cumulative
+file.[^lamas-releases]
+
 The curation continued too, though no longer under the SSDA name. DSC did not publish new studies
 as the archive; it helped researchers prepare their own data for publication. A two-stage pattern settled in over time. A research group first worked its
 dataset out and published it in UCLA Dataverse, with DSC helping shape it along the way. Once the data was stable, it could go to ICPSR, which has the staff to curate a
@@ -465,6 +475,9 @@ the Williams Institute studies at ICPSR (37938, 37166, 38421). The ICPSR deposit
 Williams Institute's; DSC's curation role there rests on Dennis's account. Hosted-collection
 detail is in the companion's [data hosted](history-companion.html#hosted-data) section.
 
+[^lamas-releases]: ICPSR and DataCite records establish the releases and their years (2016 to 2018). The
+roles of Stephenson and Jamison in them rest on the authors' account (October 2026).
+
 [^dataverse-count]: Three counts answer different questions, as of August 2026. About 376 datasets
 were deposited directly at UCLA, and about 1,014 legacy SSDA datasets were harvested in and
 curated by Library staff; together that is roughly 1,390 released datasets. The figure of 1,603 is
@@ -483,10 +496,10 @@ Some of the most sought-after data could not be handed out at all. Researchers n
 analyze restricted data, such as a national voter file, without receiving downloadable copies, in
 an environment that enforces who sees what. UCLA's medical enterprise had
 that through Mednet, its computing environment, which offered HIPAA-level services such as a
-HIPAA-compliant Box. The rest of campus had no access to Mednet, and outside the medical enterprise UCLA
-had no equivalent campus-wide service, though individual departments may have had their own
-arrangements: no shared, governed way to give a social science student a voter file, and, in Dennis's account, no
-secure place outside medicine to merge restricted data at scale.[^mednet]
+HIPAA-compliant Box. The rest of campus could not use Mednet. Outside the medical enterprise UCLA had no
+equivalent campus-wide service, though departments may have had their own arrangements: no shared, governed way
+to give a social science student a voter file and, in Dennis's account, no secure place to merge restricted
+data at scale.[^mednet]
 
 DSC selected and licensed Redivis, a platform for analyzing restricted data in place. It took the
 platform through UCLA's third-party risk review, which approved it. The Data Summary names protection
@@ -692,19 +705,17 @@ dates for some positions are still being confirmed (companion,
 
 ### Funding platforms and collections {#paying-for-the-systems-and-for-the-data}
 
-The repository and several shared platforms relied on cloud services. UCLA Dataverse runs on Amazon Web Services, with
-about 5.4 TiB of files, counting replication, as of May 2025; the point-cloud service has its own AWS server; Redivis is
-licensed. Dataverse first ran under the Library IT division's AWS account. When campus broke up
+UCLA Dataverse runs on Amazon Web Services, with about 5.4 TiB of files, counting replication, as of May 2025.
+The point-cloud service has its own AWS server, and Redivis is licensed. Dataverse first ran under the Library IT division's AWS account. When campus broke up
 its shared AWS arrangement and DSC got its own account, the cost landed on DSC. Powell
 infrastructure funds covered it for about two years, and after that it came out of the
 archive's operating fund.
 
-That operating fund, the one the 2014 transfer set up, paid the recurring costs: the ICPSR and
-Roper memberships, AWS, and Redivis, which University Librarian discretionary funds had backed
-for its first two years. Those costs grew. ICPSR and Roper moved to higher pricing tiers, and
-cloud costs rose with the repository; two small subscriptions, SDA and Colectica, were dropped
-along the way. The Library added money to the fund over time to cover the difference, and that
-is a large part of how the Library paid for DSC's growth.
+That operating fund, set up by the 2014 transfer, paid the recurring costs: the ICPSR and Roper
+memberships, AWS, and Redivis, which University Librarian discretionary funds backed for its first two
+years. Costs grew as ICPSR and Roper moved to higher pricing tiers and cloud costs rose, and two small
+subscriptions, SDA and Colectica, were dropped. The Library added money to the fund over time to cover the
+difference, a large part of how it paid for DSC's growth.
 
 The gift fund did a different job. The Data Archive Purchase Fund bought data for UCLA
 researchers: the L2 national voter file, the LARIAC aerial imagery, and four large English
@@ -727,24 +738,12 @@ That was wrong and was corrected on 2026-09-28. The corpora are listed in UCLA D
 
 []{#publishing-continued}[]{#publishing-continued-three-pathways-for-data}
 
-The archive never stopped publishing data for other people to use. It changed how. In 2016 to 2018, after
-the move to the Library, Elizabeth Stephenson and Jamie Jamison released the archive's own survey series to
-ICPSR: nine of the ten Los Angeles Metropolitan Area Surveys from 1970 to 1976 that a DOI search finds, and the
-Los Angeles County Social Survey for 1992 to 1995, plus a cumulative file.[^publishing-sources] From 2018 the
-Data Science Center did not publish studies as the archive. It ran the platforms where researchers
-published their own, and the researchers now came from the sciences and engineering as well as the social
-sciences. It did this in two ways: as an enabler, running the platform for others' work, and as a partner,
-curating or advising in depth when a project needed it.
+The tables below show what researchers published with DSC's platforms and help. DSC acted in two ways: as an
+enabler, running the platform for others' work, and as a partner, curating or advising in depth when a project
+needed it. The researchers came from the sciences and engineering as well as the social sciences.
 
-- UCLA Dataverse, the open route, started in 2018. Dennis and Jamison ran it from top to bottom: setup, accounts (made by
-  hand for collaborators outside UCLA), DOIs, support, and the upkeep that keeps it running. Most researchers needed only
-  that. For some projects Jamison went further, meeting with the team and advising on curation practice.
-- ICPSR, the national route. ICPSR curates to the level of individual variables, which DSC did not.
-  DSC helped projects prepare, and Jamison met with the TransPop and COVID Behind Bars teams during curation.
-- Redivis, the governed route, for data that could not be handed out. DSC curated the L2 voter files itself.
-
-Counts below are what public indexes reported on 28 October 2026. They are floors, not totals: an index misses
-uncited use, and a file download is not a user.
+Counts are what public indexes reported on 28 October 2026. They are floors, not totals: an index misses
+uncited use, and a file download is not a user.[^publishing-sources]
 
 ### Research published with UCLA Dataverse support {#as-enabler-high-profile-works-made-possible-by-the-platform}
 
@@ -781,10 +780,9 @@ Three limits matter. DOI citations capture only part of use, and a citation to a
 analyzes it. The two best-cited ICPSR studies, Generations and TransPop, come from one research team. And on Redivis no
 public per-dataset counts exist, so the evidence there is the curation credits, not reuse.
 
-[^publishing-sources]: DSC's role in running UCLA Dataverse, the roles of Stephenson and Jamison in the LAMAS and
-LACSS releases, and Jamison's support work described here rest on the authors' own account (October 2026); ICPSR,
-DataCite, and Crossref records establish the studies, DOIs, articles, and release years (2016 to 2018), not who did the
-work. One support email thread (October 2022) documents Jamison's help with the Aerosol dataset's access settings.
+[^publishing-sources]: DSC's role in running UCLA Dataverse and Jamison's support work described here rest on the authors' own account
+(October 2026); ICPSR, DataCite, and Crossref records establish the studies, DOIs, articles, and release years, not who
+did the work. One support email thread (October 2022) documents Jamison's help with the Aerosol dataset's access settings.
 Counts were retrieved on 2026-10-28 from OpenAlex, DataCite, Crossref (article citations), and the Dataverse
 file-download counter. OpenAlex resolves ICPSR version DOIs to the study, and index counts are not added together. The
 articles are paired with datasets by title and authorship; the Dataverse records do not all link them. Detail is in the
