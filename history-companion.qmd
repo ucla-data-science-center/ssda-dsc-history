@@ -639,6 +639,20 @@ and machine learning, 2018–2024), a data-science facilitator, and the rotating
 students. The full roster, with what is and is not independently documented, is in
 this companion.
 
+## Selected contemporary work and its evidence {#selected-contemporary-work}
+
+The middle column is the researchers' work; the
+right-hand column says what connects DSC to it, and how firm that connection is.
+
+| DSC contribution | Research or public output | Basis for the connection |
+|---|---|---|
+| Licensed Redivis, ran the compliance review, and curated the L2 national voter file | Research across several departments using L2 voter data | The UCLA Redivis dataset DOI (doi:10.60603/D37P4R) and FORCE11 2024 presentation document DSC's curated version; DSC records list related publications, but use of that specific version has not been verified paper by paper |
+| Led an IMLS open-science grant (Dennis as Project Director) | 15 peer-reviewed open-science lessons, each with a DOI | Federal award record (RE-252335-OLS-22) and the public lesson repositories |
+| DataSquad and DSC support for Carceral Ecologies (Nicholas Shapiro): a rebuilt processing pipeline for helicopter-surveillance data, a hosted R server, and ICPSR deposit advice | The lab's research on police helicopter surveillance, covered by the *LA Times*, *The New Yorker*, and *Bloomberg* | Shapiro's own account of DSC's role and DSC project and consultation records; the lab's autopsy dataset on UCLA Dataverse (2023) and ICPSR (study 38958, 2024), which documents hosting and deposit support, not the pipeline; the press covered the lab's research, not DSC |
+| DataSquad data integration, analysis, and visualization for the BioCritical Studies Lab (Terence Keel), and a lab collection on UCLA Dataverse | The lab's deaths-in-custody datasets, published on UCLA Dataverse (2025), including the autopsy data behind *The Coroner's Silence*; the lab's research was recognized in UCLA's 2024 Public Impact Research Awards | Public Dataverse DOIs (e.g., doi:10.25346/S6R7CHCI) and DSC project records; the award recognizes the lab's research |
+| Daniels's 3D scan of the "Boat of Hope" for the Refugee Material Culture Initiative (Kelly Nguyen) | The Vietnamese Heritage Museum's public 3D narrative, hosted on pointcloud.ucla.edu | The public narrative on DSC's server; the initiative's page on Daniels |
+| DataSquad student program | Ten graduates with documented destinations, 2023–2025, all in data or technical roles (a tracked group, not a program-wide rate) | DSC's own tracking of graduate outcomes |
+
 ## Open questions from the history's notes {#open-questions}
 
 Editorial questions that used to sit in the history's text as bracketed notes, moved here
