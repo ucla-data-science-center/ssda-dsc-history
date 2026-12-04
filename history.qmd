@@ -305,6 +305,15 @@ health, education, policy studies, law, and management as well as the social sci
 (programmer), Gina Jamison (the same person as DSC staff member Jina "Jamie" Jamison, still on staff as of October 2026), and
 Shirley Lane, who had come from the UCLA Research Library's machine-readable 1970 Census project.[^newsletter]
 
+The surveys were used well beyond their first purpose. Edward Bixler and colleagues' 1979 study of sleep
+disorders used five sleep questions added to the 1973 LAMAS wave, and it is regarded as the first rigorous
+study in sleep epidemiology [@bixler1979; @fernandezMendoza2024]. Lawrence Bobo and Vincent Hutchings used the
+1992 LACSS for their 1996 study of perceived racial group competition [@boboHutchings1996]. In 2023 Christof
+Nägel and Amy Nivette reanalyzed 1991 and 1992 survey data on confidence in the police, and the 1991 survey is
+preserved on Harvard Dataverse [@nagelNivette2023; @ssdaScss1991]. These examples show that researchers used the
+surveys, not that the archive supplied their copies. More are in the
+[older-survey table](#older-survey-data-what-survives-and-what-was-cited).
+
 ![Masthead of the archive's newsletter, about 1979.](images/newsletter/masthead-ssda-machine-readable-data.png){fig-alt="Newsletter masthead reading: The Social Science Data Archive: Access to Machine-Readable Data."}
 
 ::: {layout-ncol=2}
