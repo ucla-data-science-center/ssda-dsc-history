@@ -491,15 +491,15 @@ had no equivalent campus-wide service, though individual departments may have ha
 arrangements: no shared, governed way to give a social science student a voter file, and, in Dennis's account, no
 secure place outside medicine to merge restricted data at scale.[^mednet]
 
-DSC selected and licensed Redivis, a platform for analyzing restricted data in place, took it
-through UCLA's security and third-party risk review (protection levels P3 and P4, the two
-highest in UC's data classification), negotiated access to the restricted datasets, piloted it in 2022, and launched the
-governed service in January 2023. It set up 50 seats with data-use-agreement controls, so that
-routine requests would not wait on one person.[^redivis-source]
+DSC selected and licensed Redivis, a platform for analyzing restricted data in place. It took the
+platform through UCLA's security and third-party risk review (protection levels P3 and P4, the two
+highest in UC's data classification), negotiated access to the restricted datasets, and piloted it
+in 2022. The governed service launched in January 2023 with 50 seats and data-use-agreement
+controls, so routine requests would not wait on one person.[^redivis-source]
 
 The main case is the L2 historic voter file, more than 10 TB of national voter history bought
 through the archive's gift fund. It arrived as thousands of fragmented state-level files that had to be
-assembled before anyone could analyze them. DSC assembled it into one
+assembled before anyone could analyze them. DSC built them into one
 version-controlled national dataset, published with its own DOI (UCLA Library, *L2 Voter History
 and Demographic Dataset*, 2023, doi:10.60603/D37P4R) and presented at FORCE11 2024 by Redivis's
 CEO and Graham Straus, the doctoral student who curated it. Straus put the stewardship point
@@ -651,11 +651,11 @@ because one project can span many consultations and tasks.
 
 Between January 2020 and February 2026, datasets deposited directly in UCLA Dataverse went from 9
 to about 376. Staff grew far
-less, and mostly from redesigning existing Library positions: a
-geospatial librarian rebuilt as a Spatial Data Science Librarian (Zhiyuan Yao), a Library IT data
-manager rebuilt as a Data Science Facilitator, and a Digital Library programmer with a
-machine-learning background recruited across divisions at half time (Kristian Allen,
-2018–2024).[^staff-model] Some capacity was simply lost: when the GIS librarian left for a faculty
+less. Most of the growth came from redesigning existing Library positions. A geospatial librarian
+position was redesigned into the Spatial Data Science Librarian role (Zhiyuan Yao). A Library IT
+data manager position became the Data Science Facilitator. A Digital Library programmer with a
+machine-learning background was recruited across divisions at half time (Kristian Allen,
+2018–2024).[^staff-model] Some capacity was lost outright. When the GIS librarian left for a faculty
 position in August 2024, the position went unfilled, with the demand still there.
 
 Students made up much of the difference. DataSquad borrowed its model from a student-staffed data
@@ -678,7 +678,9 @@ student in the program.
 Norman Powell's philanthropy paid for much of the expansion: a data-scientist position, a
 deep-learning workstation and DSC space in the Young Research Library, about two years of AWS costs after DSC got its own AWS account,
 and DataSquad's seed funding, all separate from his December 2016 gift endowing the University
-Librarian position. The people who carried the work were Jamie Jamison (repository and curation),
+Librarian position.
+
+The people who carried the work were Jamie Jamison (repository and curation),
 Doug Daniels (3D and emerging technology), Leigh Phan (programmer, then data scientist), Zhiyuan
 Yao (spatial data science, until 2024), Kristian Allen (software and machine learning,
 2018–2024), a data-science facilitator, and the rotating DataSquad students. The full
