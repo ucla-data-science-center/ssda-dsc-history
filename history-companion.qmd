@@ -345,8 +345,8 @@ medical enterprise's computing environment (with HIPAA-level services such as a 
 Box), which the rest of campus could not use. There was no governed way to give a student access
 to a voter file, and no secure place outside medicine to merge FERPA-, PII-, or PHI-restricted
 data at scale (Dennis's account, 2026-09-27). To support that class of
-data, DSC selected and licensed Redivis, ran the institutional compliance review (Third-Party
-Risk Management, P3/P4 approval), negotiated access to the restricted datasets, piloted the
+data, DSC selected and licensed Redivis, took it through the institutional compliance review (Third-Party
+Risk Management, Protection Level 4, which covers P3 and below; reviewed in 2022 per Dennis; a 2025 request passed IT Security Review by 13 May 2025, with privacy and purchasing review still open in a 26 February 2026 notice; Dennis reports approval and payment for those years), negotiated access to the restricted datasets, piloted the
 platform in 2022, and launched the governed service in January 2023. It set up a 50-seat model
 with data-use-agreement controls so that routine requests would not pile up on one person.[^c-redivis-source]
 

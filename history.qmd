@@ -511,8 +511,10 @@ to give a social science student a voter file and, in Dennis's account, no secur
 data at scale.[^mednet]
 
 DSC selected and licensed Redivis, a platform for analyzing restricted data in place. It took the
-platform through UCLA's third-party risk review, which approved it. The Data Summary names protection
-levels P3 and P4, the two highest in UC's data classification. DSC then negotiated access to the
+platform through UCLA's third-party risk review at Protection Level 4, the highest in UC's data
+classification, which covers P3 and below. Dennis reports a review in 2022. A second request, also at Protection Level 4, passed IT Security Review by
+13 May 2025. Its data privacy and purchasing review was then in progress, and a 26 February 2026 notice on the same
+request still listed the privacy review as ahead. Dennis reports that the 2025 request was approved and that DSC paid for Redivis in those years. DSC negotiated access to the
 restricted datasets and piloted the platform in 2022. The governed service launched in January 2023 with 50 seats and data-use-agreement
 controls, so routine requests would not wait on one person.[^redivis-source]
 
