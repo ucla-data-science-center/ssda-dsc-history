@@ -7,6 +7,10 @@ project:
     - history.qmd
     - history-companion.qmd
 
+language:
+  search-text: "Search this site"
+  search-no-results-text: "No results on this site. The research site has its own search."
+
 website:
   title: "UCLA's Social Science Data Archive: an institutional history"
   favicon: images/brand/dsc-cube.svg
@@ -29,6 +33,8 @@ website:
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/index.html
           - text: "Research enabled"
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/research.html
+          - text: "Data publication and reuse"
+            href: https://ucla-data-science-center.github.io/dsc-stats-reports/publication.html
           - text: "Research capability built"
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/capability.html
           - text: "Shared investments"

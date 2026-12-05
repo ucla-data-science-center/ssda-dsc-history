@@ -10,6 +10,8 @@ left:
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/index.html
       - text: "Research enabled"
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/research.html
+      - text: "Data publication and reuse"
+        href: https://ucla-data-science-center.github.io/dsc-stats-reports/publication.html
       - text: "Research capability built"
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/capability.html
       - text: "Shared investments"
