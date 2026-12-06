@@ -1,0 +1,17 @@
+# Figures the history shares with the research site (dsc-stats-reports).
+# Each key is a path in that site's _variables.yml, which is where the
+# current value lives. scripts/check_shared_figures.py fails when the
+# history no longer contains the value the research site now gives.
+# Add a key here when the history repeats a number the research site owns.
+keys:
+  - dataverse.datasets_released
+  - dataverse.datasets_with_drafts
+  - dataverse.downloads_total
+  - dataverse.downloads_2020
+  - software.sloan_amount
+  - software.imls_amount
+  - software.license_scan_n
+  - software.license_scan_pct
+  - redivis.workflows
+  - gis.ucgis_2023
+  - datasquad.tasks_2025
