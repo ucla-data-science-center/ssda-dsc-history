@@ -4,31 +4,39 @@
 # are absolute. Keep the order and labels identical so the bar does not change when readers cross over.
 title: "Data Science Center record"
 left:
-  - text: "Research enabled"
+  - text: "Overview"
+    href: https://ucla-data-science-center.github.io/dsc-stats-reports/index.html
+  - text: "Data publication and reuse"
     menu:
-      - text: "Home"
-        href: https://ucla-data-science-center.github.io/dsc-stats-reports/index.html
-      - text: "Research enabled"
-        href: https://ucla-data-science-center.github.io/dsc-stats-reports/research.html
       - text: "Data publication and reuse"
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/publication.html
-      - text: "Research capability built"
-        href: https://ucla-data-science-center.github.io/dsc-stats-reports/capability.html
       - text: "Shared investments"
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/investments.html
+      - text: "Infrastructure and usage"
+        href: https://ucla-data-science-center.github.io/dsc-stats-reports/infrastructure.html
+  - text: "Research support"
+    menu:
+      - text: "Research enabled"
+        href: https://ucla-data-science-center.github.io/dsc-stats-reports/research.html
       - text: "Consulting"
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/consulting.html
-      - text: "Instruction"
-        href: https://ucla-data-science-center.github.io/dsc-stats-reports/instruction.html
-      - text: "Infrastructure"
-        href: https://ucla-data-science-center.github.io/dsc-stats-reports/infrastructure.html
       - text: "Where users are on campus"
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/reach.html
-      - text: "About and methodology"
-        href: https://ucla-data-science-center.github.io/dsc-stats-reports/about.html
-  - text: "Archive history"
+  - text: "Teaching and researcher development"
+    menu:
+      - text: "Research capability built"
+        href: https://ucla-data-science-center.github.io/dsc-stats-reports/capability.html
+      - text: "Instruction"
+        href: https://ucla-data-science-center.github.io/dsc-stats-reports/instruction.html
+  - text: "History since 1961"
     menu:
       - text: "The history, 1961 to 2026"
         href: history.html
       - text: "Evidence companion"
         href: history-companion.html
+  - text: "Sources and methods"
+    menu:
+      - text: "About and methodology"
+        href: https://ucla-data-science-center.github.io/dsc-stats-reports/about.html
+      - text: "Metrics governance"
+        href: https://ucla-data-science-center.github.io/dsc-stats-reports/metrics-governance.html
