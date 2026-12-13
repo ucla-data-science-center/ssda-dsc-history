@@ -45,7 +45,7 @@ website:
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/consulting.html
           - text: "Where users are on campus"
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/reach.html
-      - text: "Teaching and researcher development"
+      - text: "Teaching"
         menu:
           - text: "Research capability built"
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/capability.html
