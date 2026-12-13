@@ -29,11 +29,11 @@ website:
     left:
       - text: "Overview"
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/index.html
-      - text: "Data publication and reuse"
+      - text: "Data and infrastructure"
         menu:
           - text: "Data publication and reuse"
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/publication.html
-          - text: "Shared investments"
+          - text: "Shared funding and resources"
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/investments.html
           - text: "Infrastructure and usage"
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/infrastructure.html
@@ -47,7 +47,7 @@ website:
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/reach.html
       - text: "Teaching"
         menu:
-          - text: "Research capability built"
+          - text: "Research skills developed"
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/capability.html
           - text: "Instruction"
             href: https://ucla-data-science-center.github.io/dsc-stats-reports/instruction.html
