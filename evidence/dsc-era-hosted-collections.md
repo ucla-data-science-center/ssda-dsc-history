@@ -29,8 +29,8 @@ Dataverse. Confirmed live via ICPSR search for "Williams Institute" — 5 real s
   lesbian, gay, and bisexual adults.
 - **Combined Generations Wave 1 and TransPop surveys** (ICPSR 38421) — a merged/reweighted
   dataset for combined-population analysis.
-- **Mapping LGBTQ Equality: 2010 to 2020** (ICPSR 37877) — state-level LGBTQ policy tracking,
-  ~40 laws/policies across all 50 states + DC + 5 territories.
+- ~~Mapping LGBTQ Equality: 2010 to 2020 (ICPSR 37877)~~ — REMOVED 2026-10-28. ICPSR record credits
+  Movement Advancement Project as author; Williams Institute is only a cited data source. Not DSC work per Tim.
 - Project STRIDE (ICPSR 35525) is a fifth hit but predates the Williams Institute/DSC-era
   connection (2004-2005 data, released 2018) — likely a keyword-match false positive, not
   DSC-curation evidence; don't cite this one for that claim.

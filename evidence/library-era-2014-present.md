@@ -369,7 +369,7 @@ connection?
 | Collection | Created | Items | Note |
 |---|---|---:|---|
 | UCLA Law Behind Bars Data Project | 2022-01-28 | 1,169 | COVID-19 in prisons/jails/detention nationally (uclacovidbehindbars.org); UCLA Law-run, DSC-hosted ✅ |
-| Williams Institute | 2021-05-27 | 3 (Dataverse) | Small Dataverse footprint understates it: DSC curation/consulting supported Williams Institute data reaching **ICPSR** directly — TransPop (ICPSR 37938, first national probability sample of transgender people in the US), Generations (ICPSR 37166), combined (38421), Mapping LGBTQ Equality 2010–2020 (37877) ✅ |
+| Williams Institute | 2021-05-27 | 3 (Dataverse) | Small Dataverse footprint understates it: DSC curation/consulting supported Williams Institute data reaching **ICPSR** directly — TransPop (ICPSR 37938, first national probability sample of transgender people in the US), Generations (ICPSR 37166), combined (38421) ✅ (Mapping LGBTQ Equality 37877 removed 2026-10-28: Movement Advancement Project's record, not DSC) |
 | Cotsen Institute of Archaeology | 2020-09-16 | 108 | ✅ |
 | DIG (Digital Information Gateway) | 2020-09-16 | 6,360 | Largest collection DSC hosts — bigger than the entire historical SSDA/LAMAS/SCSS/LACSS corpus (571). Stated mission: "expand citation practices" in archaeology — the same data-citation ethos, a different field, larger scale ✅ |
 
