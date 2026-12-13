@@ -14,7 +14,7 @@ left:
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/investments.html
       - text: "Infrastructure and usage"
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/infrastructure.html
-  - text: "Research collaborations"
+  - text: "Research support"
     menu:
       - text: "Research enabled"
         href: https://ucla-data-science-center.github.io/dsc-stats-reports/research.html
